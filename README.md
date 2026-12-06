@@ -1,200 +1,119 @@
-# 👋 Hi, I'm Atul Agarwal
+# Atul Agarwal
 
-### Software Engineer | AI Engineering | Agentic AI | On-Device AI | Mobile Automation
+### AI Engineer @ Samsung R&D | Agentic AI · LLM Systems · RAG · On-Device AI
 
-I’m a **Software Engineer working on AI-driven automation**, with a focus on building intelligent systems that combine **LLMs, Agentic AI, RAG, Mobile Automation, and Edge AI**.
+I build intelligent systems that bridge AI research and real-world engineering — from autonomous agents that interact with mobile devices to production-oriented RAG pipelines and efficient on-device LLM inference.
 
-I’m particularly interested in turning AI research into **practical, reliable, and measurable systems** — from retrieval and tool-using agents to intelligent mobile testing and efficient on-device inference.
+**2× Samsung Annual Award Winner** · **2× IEEE Author** · AI Researcher & Engineer · Noida, India
 
----
-
-## 🧠 What I Build
-
-* 🤖 **Agentic AI & Tool-Using LLM Systems**
-* 📱 **AI-powered Mobile Automation & GUI Agents**
-* 🔎 **Retrieval-Augmented Generation (RAG) Systems**
-* ⚡ **On-Device / Edge AI & Efficient LLM Inference**
-* 🔧 **MCP & Intelligent Tool Routing**
-* 🧪 **AI-driven Software Testing & Automation**
-* 🧠 **LLM / SLM Applications & Inference**
-* 🔬 **AI Research & Experimental Systems**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atulagarwal2002/)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atulagarwal09082002@gmail.com)
 
 ---
 
-## 🚀 Research & Publications
+## About Me
 
-My research interests focus on **efficient AI systems, agentic architectures, context engineering, and intelligent software automation**.
+I'm a Software Engineer at **Samsung R&D Institute India**, working at the intersection of Artificial Intelligence, automation, and software engineering.
 
-### 📄 Predictive Context Routing for Low-Latency Tool Execution in MCP Systems
+My work focuses on building practical AI systems that go beyond prototypes — combining LLMs, autonomous agents, retrieval systems, mobile automation, and edge intelligence.
 
-Research on improving **Model Context Protocol (MCP)** tool execution by predicting upcoming tool requirements and proactively preparing execution context.
+I'm particularly interested in making AI systems more **reliable, efficient, measurable, and deployable in real-world environments.**
 
-**Key ideas:**
-
-`Predictive Routing` · `Tool Prefetching` · `Context Caching` · `Confidence-Based Scheduling` · `Low-Latency AI Systems`
-
-The work explores how intelligent routing and prefetching can reduce tool cold-start overhead and improve the responsiveness of tool-using AI agents.
-
----
-
-### 🔬 Other Research Interests
-
-* **Context Engineering for LLM-based Systems**
-* **Retrieval Optimization & RAG**
-* **AI-driven Software Testing**
-* **Mobile GUI Agents**
-* **On-Device Learning & Edge AI**
-* **Low-Latency Agentic Systems**
-* **LLM Context Management**
-* **Risk-Driven Intelligent Test Automation**
-
-> **Research → Prototype → Experiment → Measure → Improve**
+- 🤖 Building Agentic AI systems and autonomous GUI agents.
+- 🔎 Engineering Retrieval-Augmented Generation (RAG) pipelines.
+- 📱 Exploring AI-powered Android automation and mobile intelligence.
+- ⚡ Developing efficient On-Device LLM and SLM applications.
+- 🔗 Working with MCP, tool calling, and intelligent context routing.
+- 🔐 Exploring LLM security, AI safety, and trustworthy AI systems.
+- 🔬 Conducting research in LLM efficiency, attention mechanisms, and context reliability.
 
 ---
 
-## 🛠️ Technology Stack
+## 🏆 Achievements & Recognition
 
-### Artificial Intelligence
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)
-
-**LLMs · SLMs · Generative AI · Embeddings · Fine-tuning · Quantization · LLM Inference**
-
-### Agentic AI
-
-**LangChain · LangGraph · CrewAI · MCP · Tool Calling · Multi-Agent Systems · Context Engineering**
-
-### RAG & Knowledge Systems
-
-**Qdrant · FAISS · ChromaDB · Milvus · Sentence Transformers · Semantic Search · Vector Retrieval**
-
-### Edge & On-Device AI
-
-**LLaMA.cpp · GGUF · Ollama · LiteRT · LiteRT-LM · Quantized Models · Edge Inference**
-
-### Mobile AI & Automation
-
-**Android · ADB · Accessibility API · VLM Agents · DroidRun · AndroidWorld · Mobile GUI Automation**
-
-### Backend & Engineering
-
-**FastAPI · Docker · REST APIs · SQLite · SQL · Git · Linux**
-
-### Machine Learning & Computer Vision
-
-**OpenCV · MediaPipe · TensorFlow · Keras · Scikit-learn · NLP · Computer Vision**
+- 🥇 **2× Samsung Annual Award Winner** — Including Emerging Star of the Year 2025.
+- 📄 **2× IEEE Research Author** — Published and presented AI research.
+- 🏅 **SBPA 2026 Bronze Award** — Research recognition.
+- 🎓 **UC Berkeley Research Intern** — Worked on AI applications for rural healthcare.
+- 🌟 **Samsung Emerging Star Award 2025** — Recognized at Samsung R&D Institute India.
 
 ---
 
-## 🔥 Selected Work
+## 🔬 Research & Publications
 
-### 🤖 AI-Powered Mobile Automation
+| Research | Focus | Status |
+|---|---|---|
+| **MCP+: Predictive Context Routing** | Reducing MCP tool cold-start latency through predictive context selection | Published — IEEE IC3SIS 2026 |
+| **Lost in Conversation** | Quantifying context drift in multi-turn Large Language Models | ADCIS 2026 |
+| **ΔynAttn** | Entropy-guided attention optimization for efficient on-device LLM inference | SBPA 2026 |
 
-Building intelligent mobile automation workflows that combine:
+**Selected Publication**
 
-```text
-Test Specification
-        ↓
-LLM / SLM
-        ↓
-UI Understanding
-        ↓
-Action Planning
-        ↓
-Accessibility / ADB Execution
-        ↓
-Validation
-```
-
-Exploring **VLMs, Accessibility Trees, Android automation, lightweight models, and agentic workflows** to make mobile software testing more autonomous and scalable.
+📄 [MCP+: Reducing Tool Cold-Start Latency via Predictive Context Routing — IEEE Xplore](https://ieeexplore.ieee.org/document/11608312)
 
 ---
 
-### 🔎 Production RAG Systems
+## 🛠️ Technical Stack
 
-Building retrieval-augmented systems using:
+**Programming Languages**
 
-```text
-Documents
-   ↓
-Embeddings
-   ↓
-Vector Retrieval
-   ↓
-Context Construction
-   ↓
-LLM
-   ↓
-Grounded Response
-```
+`Python` `C++` `C` `SQL`
 
-with technologies including **Qdrant, FAISS, ChromaDB, Milvus and Sentence Transformers**.
+**Generative AI & LLM Engineering**
 
----
+`LLMs` `SLMs` `RAG` `Embeddings` `Fine-Tuning` `Quantization` `Prompt Engineering` `LLM Inference` `Hugging Face` `PyTorch`
 
-### ⚡ MCP Predictive Context Routing
+**Agentic AI & Orchestration**
 
-Researching intelligent execution-layer techniques for **MCP-based AI systems**, including:
+`LangChain` `LangGraph` `CrewAI` `MCP` `A2A` `Tool Calling` `Multi-Agent Systems` `Context Engineering`
 
-* Predicting upcoming tool requirements
-* Confidence-ranked routing
-* Asynchronous prefetching
-* Context caching
-* Reducing tool cold-start latency
+**Vector Databases & Retrieval**
 
----
+`Qdrant` `FAISS` `ChromaDB` `Milvus` `Sentence Transformers` `HDBSCAN`
 
-### 📱 Edge & On-Device AI
+**On-Device & Edge AI**
 
-Experimenting with local AI models and efficient inference using:
+`llama.cpp` `GGUF` `Ollama` `LiteRT` `LiteRT-LM` `ONNX`
 
-**GGUF · LLaMA.cpp · Ollama · LiteRT · LiteRT-LM**
+**Mobile Automation & Computer Use**
 
-with an emphasis on:
+`Android` `ADB` `Accessibility API` `VLM Agents` `DroidRun` `AndroidWorld` `Selenium` `Playwright`
 
-**Privacy · Low Latency · Resource Efficiency · Local Inference**
+**Machine Learning & Computer Vision**
+
+`TensorFlow` `Keras` `Scikit-learn` `OpenCV` `MediaPipe` `NLP`
+
+**Backend & Engineering Tools**
+
+`FastAPI` `Docker` `REST APIs` `SQLite` `Git` `Linux` `Streamlit`
+
+**Security & Mobile Application Security**
+
+`Android Security` `Knox Vault` `Android Keystore` `Frida` `Fuzzing`
 
 ---
 
-## 📚 Currently Exploring
+## 💡 Engineering Philosophy
 
-```text
-Agentic AI
-     ↓
-Context Engineering
-     ↓
-Tool-Using LLMs
-     ↓
-MCP
-     ↓
-Mobile GUI Agents
-     ↓
-Edge AI
-     ↓
-Efficient LLM Inference
-```
-
-I’m especially interested in:
-
-> **How can AI systems become more autonomous, efficient, reliable, and capable of operating in real-world environments?**
+> **Build systems, not just demos.**  
+> **Measure performance, not just outputs.**  
+> **Optimize for reliability, not just intelligence.**  
+> **Turn research into real-world impact.**
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/atulagarwal2002)
+I'm interested in collaborating on:
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Atulag2002)
+- Agentic AI and autonomous systems.
+- Production-grade RAG and LLM applications.
+- On-Device AI and efficient LLM inference.
+- AI Security, LLM Safety, and trustworthy AI.
+- Applied AI research and engineering.
 
----
+📩 **Email:** [atulagarwal09082002@gmail.com](mailto:atulagarwal09082002@gmail.com)
 
-### 💡 Engineering Philosophy
+💼 **LinkedIn:** [linkedin.com/in/atulagarwal2002](https://www.linkedin.com/in/atulagarwal2002/)
 
-> **Build systems, not just demos.**
-> **Measure results, not just outputs.**
-> **Turn research into reality.**
-
-⭐ If you find something interesting in my repositories, feel free to explore, star, or connect.
+⭐ If you find my work interesting, feel free to explore my repositories and connect!
